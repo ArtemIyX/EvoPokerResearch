@@ -1,0 +1,68 @@
+# Build dirs
+/build/
+/out/
+/bin/
+/obj/
+/cmake-build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+install_manifest.txt
+_deps/
+
+# Compiled
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pch
+*.gch
+*.d
+*.ilk
+*.pdb
+*.exp
+
+# Debug / profiling
+*.log
+*.dSYM/
+*.stackdump
+core
+core.*
+*.profraw
+*.gcda
+*.gcno
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.vcxproj.user
+*.suo
+*.user
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+.cache/
+.clangd/
+
+# Package managers
+/vcpkg_installed/
+/.conan/
+/conan_build/
+
+# OS
+.DS_Store
+Thumbs.db
