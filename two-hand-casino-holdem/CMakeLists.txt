@@ -1,0 +1,40 @@
+find_package(Threads REQUIRED)
+add_library(two_hand_casino_holdem_rules src/study.cpp src/policy.cpp src/research.cpp src/export.cpp)
+find_package(Git QUIET)
+if(Git_FOUND)
+    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --short HEAD
+                    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+                    OUTPUT_VARIABLE two_hand_revision OUTPUT_STRIP_TRAILING_WHITESPACE ERROR_QUIET)
+    if(two_hand_revision MATCHES "^[0-9a-f]+$")
+        target_compile_definitions(two_hand_casino_holdem_rules PRIVATE "TWO_HAND_REVISION=\"${two_hand_revision}\"")
+    endif()
+endif()
+target_include_directories(two_hand_casino_holdem_rules PUBLIC include)
+target_compile_features(two_hand_casino_holdem_rules PUBLIC cxx_std_20)
+target_link_libraries(two_hand_casino_holdem_rules PUBLIC casino_holdem_rules PRIVATE Threads::Threads)
+if(MSVC)
+    target_compile_options(two_hand_casino_holdem_rules PRIVATE /W4 /utf-8)
+else()
+    target_compile_options(two_hand_casino_holdem_rules PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_executable(two_hand_casino_holdem src/main.cpp)
+target_link_libraries(two_hand_casino_holdem PRIVATE two_hand_casino_holdem_rules)
+if(BUILD_TESTING)
+    add_executable(two_hand_casino_holdem_tests tests/tests.cpp)
+    target_link_libraries(two_hand_casino_holdem_tests PRIVATE two_hand_casino_holdem_rules)
+    add_test(NAME two_hand_casino_holdem.rules COMMAND two_hand_casino_holdem_tests)
+    add_test(NAME two_hand_casino_holdem.reduced COMMAND two_hand_casino_holdem_tests reduced)
+    set_tests_properties(two_hand_casino_holdem.rules two_hand_casino_holdem.reduced PROPERTIES LABELS unit)
+    set(policy "${CMAKE_CURRENT_BINARY_DIR}/two-hand-policy-$<CONFIG>.bin")
+    add_test(NAME two_hand_casino_holdem.policy COMMAND two_hand_casino_holdem_tests full "${policy}")
+    set_tests_properties(two_hand_casino_holdem.policy PROPERTIES LABELS slow FIXTURES_SETUP two_hand_policy)
+    add_test(NAME two_hand_casino_holdem.cli COMMAND "${CMAKE_COMMAND}"
+        "-DCLI=$<TARGET_FILE:two_hand_casino_holdem>" -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/cli.cmake")
+    set_tests_properties(two_hand_casino_holdem.cli PROPERTIES LABELS smoke)
+    add_test(NAME two_hand_casino_holdem.simulation COMMAND "${CMAKE_COMMAND}"
+        "-DCLI=$<TARGET_FILE:two_hand_casino_holdem>" "-DPOLICY=${policy}"
+        "-DOUTPUT=${CMAKE_CURRENT_BINARY_DIR}/two-hand-results-$<CONFIG>"
+        -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/simulation.cmake")
+    set_tests_properties(two_hand_casino_holdem.simulation PROPERTIES
+        LABELS "smoke;slow" FIXTURES_REQUIRED two_hand_policy)
+endif()

@@ -1,0 +1,25 @@
+execute_process(COMMAND "${CLI}" --help RESULT_VARIABLE status OUTPUT_VARIABLE help)
+if(NOT status EQUAL 0 OR NOT help MATCHES "validate-deal")
+    message(FATAL_ERROR "help failed")
+endif()
+set(visible --hand-a As Ks --hand-b Ad 7c --flop Qs Js 2d)
+execute_process(COMMAND "${CLI}" validate-deal ${visible} Tc 6s 8h 9h 3
+                RESULT_VARIABLE status OUTPUT_VARIABLE valid)
+if(NOT status EQUAL 0 OR NOT valid MATCHES "Valid two-hand deal")
+    message(FATAL_ERROR "valid deal rejected")
+endif()
+execute_process(COMMAND "${CLI}" validate-deal ${visible} Tc 6s 8h As 3
+                RESULT_VARIABLE status ERROR_VARIABLE bad)
+if(NOT status EQUAL 2 OR NOT bad MATCHES "duplicate card")
+    message(FATAL_ERROR "duplicate accepted")
+endif()
+execute_process(COMMAND "${CLI}" validate-deal ${visible} Tc 6s 8h 9h 0
+                RESULT_VARIABLE status ERROR_VARIABLE bad)
+if(NOT status EQUAL 2 OR NOT bad MATCHES "mask")
+    message(FATAL_ERROR "invalid mask accepted")
+endif()
+execute_process(COMMAND "${CLI}" solve ${visible}
+                RESULT_VARIABLE status OUTPUT_VARIABLE valid)
+if(NOT status EQUAL 0 OR NOT valid MATCHES "Completions: 893970")
+    message(FATAL_ERROR "conditional solve failed")
+endif()

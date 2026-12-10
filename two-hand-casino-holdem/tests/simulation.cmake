@@ -1,0 +1,27 @@
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}" --rounds 10000 --seed 42
+                --output-dir "${OUTPUT}" RESULT_VARIABLE status OUTPUT_VARIABLE first)
+if(NOT status EQUAL 0 OR NOT first MATCHES "Rounds: 10000")
+    message(FATAL_ERROR "simulation failed")
+endif()
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}" --rounds 10000 --seed 42
+                RESULT_VARIABLE status OUTPUT_VARIABLE second)
+string(REGEX REPLACE "Simulation wall seconds: [^\n]*" "" first "${first}")
+string(REGEX REPLACE "Simulation wall seconds: [^\n]*" "" second "${second}")
+if(NOT status EQUAL 0 OR NOT first STREQUAL second)
+    message(FATAL_ERROR "same-seed outputs differ")
+endif()
+file(READ "${OUTPUT}/simulation-10000.json" json)
+file(READ "${OUTPUT}/simulation-10000.csv" csv)
+string(JSON schema GET "${json}" schema)
+string(JSON rounds GET "${json}" rounds)
+string(JSON net GET "${json}" scenarios 0 net_sum)
+string(JSON split GET "${json}" scenarios 1 net_sum)
+if(NOT schema EQUAL 1 OR NOT rounds EQUAL 10000 OR NOT net EQUAL -18 OR
+    NOT split EQUAL -484 OR NOT csv MATCHES "\"net_sum\",${net}[\r\n]")
+    message(FATAL_ERROR "report exports disagree")
+endif()
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}.missing" --rounds 10000 --seed 42
+                RESULT_VARIABLE status ERROR_VARIABLE error)
+if(NOT status EQUAL 2 OR NOT error MATCHES "policy")
+    message(FATAL_ERROR "missing artifact accepted")
+endif()
