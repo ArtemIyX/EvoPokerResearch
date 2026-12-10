@@ -1,0 +1,361 @@
+schema,ruleset,source,seed,sample,denominator,policy,preflop,category,count,rounds,rate
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,High card,9685836468000,55627620048000,0.17411919581751437
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,High card,9205509060000,53110533168000,0.17332737050258942
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,High card,9205509060000,53110533168000,0.17332737050258942
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,High card,9114477372000,52607115792000,0.1732555992622208
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,High card,9205509060000,53110533168000,0.17332737050258942
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,High card,9020858220000,52103698416000,0.17313278124667394
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,High card,9205509060000,53110533168000,0.17332737050258942
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,High card,8579757384000,49754417328000,0.17244212362972686
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,High card,9205509060000,53110533168000,0.17332737050258942
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Pair,24377439240000,55627620048000,0.4382254574070431
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Pair,23244638472000,53110533168000,0.43766531957930505
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Pair,23244638472000,53110533168000,0.43766531957930505
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Pair,23024510625600,52607115792000,0.4376691304772377
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Pair,23244638472000,53110533168000,0.43766531957930505
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Pair,22800809275200,52103698416000,0.4376044305560914
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Pair,23244638472000,53110533168000,0.43766531957930505
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Pair,21750147777600,49754417328000,0.4371500852721231
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Pair,23244638472000,53110533168000,0.43766531957930505
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Two pair,13070007720000,55627620048000,0.23495536405695844
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Two pair,12500960472000,53110533168000,0.23537629404805224
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Two pair,12500960472000,53110533168000,0.23537629404805224
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Two pair,12388181256000,52607115792000,0.2354848972329306
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Two pair,12500960472000,53110533168000,0.23537629404805224
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Two pair,12274758144000,52103698416000,0.2355832410589623
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Two pair,12500960472000,53110533168000,0.23537629404805224
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Two pair,11744604590400,49754417328000,0.23605149494516456
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Two pair,12500960472000,53110533168000,0.23537629404805224
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Three of a kind,2686741596000,55627620048000,0.048298697547758875
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Three of a kind,2575569506400,53110533168000,0.04849451422852265
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Three of a kind,2575569506400,53110533168000,0.04849451422852265
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Three of a kind,2553552540000,52607115792000,0.04854005967740813
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Three of a kind,2575569506400,53110533168000,0.04849451422852265
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Three of a kind,2531399666400,52103698416000,0.04858387683325485
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Three of a kind,2575569506400,53110533168000,0.04849451422852265
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Three of a kind,2427759972000,49754417328000,0.04879486289619844
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Three of a kind,2575569506400,53110533168000,0.04849451422852265
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Straight,2569652316000,55627620048000,0.046193820871406985
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Straight,2454698109600,53110533168000,0.046218668184619116
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Straight,2454698109600,53110533168000,0.046218668184619116
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Straight,2418993482400,52607115792000,0.045982248712594466
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Straight,2454698109600,53110533168000,0.046218668184619116
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Straight,2390229626400,52103698416000,0.045874471468727994
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Straight,2454698109600,53110533168000,0.046218668184619116
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Straight,2283509448000,49754417328000,0.04589561230204424
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Straight,2454698109600,53110533168000,0.046218668184619116
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Flush,1683010375200,55627620048000,0.030254941227896553
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Flush,1633759696800,53110533168000,0.030761500579029547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Flush,1633759696800,53110533168000,0.030761500579029547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Flush,1623915928800,52607115792000,0.030868750440923243
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Flush,1633759696800,53110533168000,0.030761500579029547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Flush,1614082377600,52103698416000,0.03097826884980487
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Flush,1633759696800,53110533168000,0.030761500579029547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Flush,1552992170400,49754417328000,0.031213151591387076
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Flush,1633759696800,53110533168000,0.030761500579029547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Full house,1444149907200,55627620048000,0.025961022706955123
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Full house,1388166595200,53110533168000,0.02613731236342387
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Full house,1388166595200,53110533168000,0.02613731236342387
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Full house,1376969932800,52607115792000,0.026174594673547883
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Full house,1388166595200,53110533168000,0.02613731236342387
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Full house,1365773270400,52103698416000,0.026212597414785405
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Full house,1388166595200,53110533168000,0.02613731236342387
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Full house,1313522179200,49754417328000,0.02640011178385958
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Full house,1388166595200,53110533168000,0.02613731236342387
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Four of a kind,93491798400,55627620048000,0.0016806722689075631
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Four of a kind,90322214400,53110533168000,0.0017006459738276676
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Four of a kind,90322214400,53110533168000,0.0017006459738276676
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Four of a kind,89688297600,52607115792000,0.0017048700779303883
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Four of a kind,90322214400,53110533168000,0.0017006459738276676
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Four of a kind,89054380800,52103698416000,0.0017091758072331615
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Four of a kind,90322214400,53110533168000,0.0017006459738276676
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Four of a kind,86096102400,49754417328000,0.0017304212776208757
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Four of a kind,90322214400,53110533168000,0.0017006459738276676
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Straight flush,15492708000,55627620048000,0.0002785074750030945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Straight flush,15115874400,53110533168000,0.0002846116108867755
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Straight flush,15115874400,53110533168000,0.0002846116108867755
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Straight flush,15034140000,52607115792000,0.00028578149122340313
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Straight flush,15115874400,53110533168000,0.0002846116108867755
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Straight flush,14942188800,52103698416000,0.0002867778920548096
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Straight flush,15115874400,53110533168000,0.0002846116108867755
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Straight flush,14240872800,49754417328000,0.00028622328558525293
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Straight flush,15115874400,53110533168000,0.0002846116108867755
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,all-dealt,,,Royal flush,1797919200,55627620048000,3.2320620555914674e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,reoptimized,Royal flush,1793167200,53110533168000,3.376292974366926e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,optimal,frozen,Royal flush,1793167200,53110533168000,3.376292974366926e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,reoptimized,Royal flush,1792216800,52607115792000,3.406795398337621e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-flop-check,frozen,Royal flush,1793167200,53110533168000,3.376292974366926e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,reoptimized,Royal flush,1791266400,52103698416000,3.437887241129006e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-turn-check,frozen,Royal flush,1793167200,53110533168000,3.376292974366926e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,reoptimized,Royal flush,1786831200,49754417328000,3.591301629000156e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,exact,,55627620048000,showdown,force-both-check,frozen,Royal flush,1793167200,53110533168000,3.376292974366926e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,High card,1661,10000,0.1661
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,High card,1578,9525,0.16566929133858269
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,High card,1578,9525,0.16566929133858269
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,High card,1561,9420,0.1657112526539278
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,High card,1578,9525,0.16566929133858269
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,High card,1548,9339,0.1657565049791198
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,High card,1578,9525,0.16566929133858269
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,High card,1482,8920,0.16614349775784754
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,High card,1578,9525,0.16566929133858269
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Pair,4432,10000,0.4432
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Pair,4215,9525,0.44251968503937006
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Pair,4215,9525,0.44251968503937006
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Pair,4164,9420,0.44203821656050957
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Pair,4215,9525,0.44251968503937006
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Pair,4122,9339,0.4413748795374237
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Pair,4215,9525,0.44251968503937006
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Pair,3924,8920,0.4399103139013453
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Pair,4215,9525,0.44251968503937006
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Two pair,2309,10000,0.2309
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Two pair,2199,9525,0.23086614173228345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Two pair,2199,9525,0.23086614173228345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Two pair,2178,9420,0.23121019108280255
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Two pair,2199,9525,0.23086614173228345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Two pair,2161,9339,0.2313952243280865
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Two pair,2199,9525,0.23086614173228345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Two pair,2072,8920,0.23228699551569507
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Two pair,2199,9525,0.23086614173228345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Three of a kind,521,10000,0.0521
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Three of a kind,499,9525,0.05238845144356955
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Three of a kind,499,9525,0.05238845144356955
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Three of a kind,491,9420,0.05212314225053079
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Three of a kind,499,9525,0.05238845144356955
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Three of a kind,489,9339,0.05236106649534211
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Three of a kind,499,9525,0.05238845144356955
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Three of a kind,470,8920,0.052690582959641255
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Three of a kind,499,9525,0.05238845144356955
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Straight,506,10000,0.0506
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Straight,481,9525,0.050498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Straight,481,9525,0.050498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Straight,478,9420,0.05074309978768578
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Straight,481,9525,0.050498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Straight,474,9339,0.05075489881143591
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Straight,481,9525,0.050498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Straight,451,8920,0.050560538116591926
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Straight,481,9525,0.050498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Flush,295,10000,0.0295
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Flush,288,9525,0.030236220472440945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Flush,288,9525,0.030236220472440945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Flush,286,9420,0.030360934182590234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Flush,288,9525,0.030236220472440945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Flush,284,9339,0.03041010814862405
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Flush,288,9525,0.030236220472440945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Flush,272,8920,0.030493273542600896
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Flush,288,9525,0.030236220472440945
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Full house,252,10000,0.0252
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Full house,242,9525,0.025406824146981626
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Full house,242,9525,0.025406824146981626
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Full house,239,9420,0.02537154989384289
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Full house,242,9525,0.025406824146981626
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Full house,238,9339,0.025484527251311704
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Full house,242,9525,0.025406824146981626
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Full house,228,8920,0.025560538116591928
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Full house,242,9525,0.025406824146981626
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Four of a kind,20,10000,0.002
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Four of a kind,19,9525,0.001994750656167979
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Four of a kind,19,9525,0.001994750656167979
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Four of a kind,19,9420,0.0020169851380042463
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Four of a kind,19,9525,0.001994750656167979
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Four of a kind,19,9339,0.0020344790662811863
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Four of a kind,19,9525,0.001994750656167979
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Four of a kind,17,8920,0.001905829596412556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Four of a kind,19,9525,0.001994750656167979
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Straight flush,3,10000,0.0003
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Straight flush,3,9525,0.00031496062992125983
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Straight flush,3,9525,0.00031496062992125983
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Straight flush,3,9420,0.0003184713375796178
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Straight flush,3,9525,0.00031496062992125983
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Straight flush,3,9339,0.00032123353678124
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Straight flush,3,9525,0.00031496062992125983
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Straight flush,3,8920,0.00033632286995515697
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Straight flush,3,9525,0.00031496062992125983
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,all-dealt,,,Royal flush,1,10000,0.0001
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,reoptimized,Royal flush,1,9525,0.00010498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,optimal,frozen,Royal flush,1,9525,0.00010498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,reoptimized,Royal flush,1,9420,0.00010615711252653928
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-flop-check,frozen,Royal flush,1,9525,0.00010498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,reoptimized,Royal flush,1,9339,0.00010707784559374665
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-turn-check,frozen,Royal flush,1,9525,0.00010498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,reoptimized,Royal flush,1,8920,0.00011210762331838565
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000,showdown,force-both-check,frozen,Royal flush,1,9525,0.00010498687664041995
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,High card,173887,1000000,0.173887
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,High card,165222,954520,0.17309433013451786
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,High card,165222,954520,0.17309433013451786
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,High card,163577,945363,0.1730308886639312
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,High card,165222,954520,0.17309433013451786
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,High card,161886,936209,0.17291651757246512
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,High card,165222,954520,0.17309433013451786
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,High card,153907,893955,0.17216414696489196
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,High card,165222,954520,0.17309433013451786
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Pair,439290,1000000,0.43929
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Pair,418879,954520,0.4388373213761891
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Pair,418879,954520,0.4388373213761891
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Pair,414876,945363,0.4388536466944444
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Pair,418879,954520,0.4388373213761891
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Pair,410755,936209,0.43874284481349785
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Pair,418879,954520,0.4388373213761891
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Pair,391701,893955,0.43816635065523435
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Pair,418879,954520,0.4388373213761891
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Two pair,234504,1000000,0.234504
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Two pair,224097,954520,0.23477454636885556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Two pair,224097,954520,0.23477454636885556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Two pair,222010,945363,0.23484100816300194
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Two pair,224097,954520,0.23477454636885556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Two pair,219967,936209,0.2349550153865216
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Two pair,224097,954520,0.23477454636885556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Two pair,210595,893955,0.23557673484683234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Two pair,224097,954520,0.23477454636885556
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Three of a kind,48394,1000000,0.048394
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Three of a kind,46433,954520,0.04864539244856053
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Three of a kind,46433,954520,0.04864539244856053
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Three of a kind,46028,945363,0.04868817586472075
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Three of a kind,46433,954520,0.04864539244856053
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Three of a kind,45651,936209,0.04876154790223123
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Three of a kind,46433,954520,0.04864539244856053
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Three of a kind,43824,893955,0.04902260180881588
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Three of a kind,46433,954520,0.04864539244856053
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Straight,46166,1000000,0.046166
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Straight,44098,954520,0.04619913673888446
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Straight,44098,954520,0.04619913673888446
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Straight,43474,945363,0.04598656812250956
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Straight,44098,954520,0.04619913673888446
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Straight,42950,936209,0.045876508343756575
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Straight,44098,954520,0.04619913673888446
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Straight,41028,893955,0.045894927597026694
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Straight,44098,954520,0.04619913673888446
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Flush,30149,1000000,0.030149
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Flush,29262,954520,0.030656246071323806
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Flush,29262,954520,0.030656246071323806
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Flush,29084,945363,0.030764901947717437
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Flush,29262,954520,0.030656246071323806
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Flush,28904,936209,0.03087344812963772
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Flush,29262,954520,0.030656246071323806
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Flush,27805,893955,0.03110335531430553
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Flush,29262,954520,0.030656246071323806
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Full house,25608,1000000,0.025608
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Full house,24589,954520,0.025760591711017057
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Full house,24589,954520,0.025760591711017057
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Full house,24389,945363,0.0257985556870747
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Full house,24589,954520,0.025760591711017057
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Full house,24178,936209,0.025825430005479547
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Full house,24589,954520,0.025760591711017057
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Full house,23239,893955,0.025995715668014608
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Full house,24589,954520,0.025760591711017057
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Four of a kind,1680,1000000,0.00168
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Four of a kind,1630,954520,0.0017076645853413234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Four of a kind,1630,954520,0.0017076645853413234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Four of a kind,1618,945363,0.0017115118742747496
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Four of a kind,1630,954520,0.0017076645853413234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Four of a kind,1612,936209,0.0017218377520404097
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Four of a kind,1630,954520,0.0017076645853413234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Four of a kind,1567,893955,0.0017528846530306336
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Four of a kind,1630,954520,0.0017076645853413234
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Straight flush,291,1000000,0.000291
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Straight flush,279,954520,0.00029229350877928173
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Straight flush,279,954520,0.00029229350877928173
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Straight flush,276,945363,0.0002919513456735667
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Straight flush,279,954520,0.00029229350877928173
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Straight flush,275,936209,0.00029373782990763813
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Straight flush,279,954520,0.00029229350877928173
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Straight flush,258,893955,0.0002886051311307616
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Straight flush,279,954520,0.00029229350877928173
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,all-dealt,,,Royal flush,31,1000000,3.1e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,reoptimized,Royal flush,31,954520,3.24770565310313e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,optimal,frozen,Royal flush,31,954520,3.24770565310313e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,reoptimized,Royal flush,31,945363,3.2791636651741185e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-flop-check,frozen,Royal flush,31,954520,3.24770565310313e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,reoptimized,Royal flush,31,936209,3.311226446231557e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-turn-check,frozen,Royal flush,31,954520,3.24770565310313e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,reoptimized,Royal flush,31,893955,3.467736071726206e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,1000000,showdown,force-both-check,frozen,Royal flush,31,954520,3.24770565310313e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,High card,1739636,10000000,0.1739636
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,High card,1653830,9547457,0.17322204226738072
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,High card,1653830,9547457,0.17322204226738072
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,High card,1637581,9456791,0.17316455444558307
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,High card,1653830,9547457,0.17322204226738072
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,High card,1620545,9366260,0.1730194335839492
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,High card,1653830,9547457,0.17322204226738072
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,High card,1541102,8943349,0.17231822217829137
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,High card,1653830,9547457,0.17322204226738072
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Pair,4385199,10000000,0.4385199
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Pair,4180841,9547457,0.4379010033771296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Pair,4180841,9547457,0.4379010033771296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Pair,4141408,9456791,0.4379295259882554
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Pair,4180841,9547457,0.4379010033771296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Pair,4101117,9366260,0.4378606829193296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Pair,4180841,9547457,0.4379010033771296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Pair,3912109,8943349,0.4374322191832165
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Pair,4180841,9547457,0.4379010033771296
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Two pair,2349727,10000000,0.2349727
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Two pair,2247314,9547457,0.23538351625987947
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Two pair,2247314,9547457,0.23538351625987947
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Two pair,2226830,9456791,0.2354741687745875
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Two pair,2247314,9547457,0.23538351625987947
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Two pair,2206712,9366260,0.23560225746455896
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Two pair,2247314,9547457,0.23538351625987947
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Two pair,2111122,8943349,0.23605497224809185
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Two pair,2247314,9547457,0.23538351625987947
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Three of a kind,482574,10000000,0.0482574
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Three of a kind,462663,9547457,0.04845929130657514
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Three of a kind,462663,9547457,0.04845929130657514
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Three of a kind,458713,9456791,0.048506200464829986
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Three of a kind,462663,9547457,0.04845929130657514
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Three of a kind,454763,9366260,0.04855331797323585
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Three of a kind,462663,9547457,0.04845929130657514
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Three of a kind,436220,8943349,0.048775911574064704
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Three of a kind,462663,9547457,0.04845929130657514
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Straight,461811,10000000,0.0461811
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Straight,441285,9547457,0.046220161033456345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Straight,441285,9547457,0.046220161033456345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Straight,434641,9456791,0.04596072811591163
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Straight,441285,9547457,0.046220161033456345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Straight,429439,9366260,0.04584957069310482
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Straight,441285,9547457,0.046220161033456345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Straight,410231,8943349,0.04586995319091316
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Straight,441285,9547457,0.046220161033456345
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Flush,301869,10000000,0.0301869
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Flush,292926,9547457,0.03068104941451949
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Flush,292926,9547457,0.03068104941451949
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Flush,291130,9456791,0.030785284352800014
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Flush,292926,9547457,0.03068104941451949
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Flush,289386,9366260,0.03089664391123031
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Flush,292926,9547457,0.03068104941451949
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Flush,278399,8943349,0.031129166490092248
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Flush,292926,9547457,0.03068104941451949
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Full house,259381,10000000,0.0259381
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Full house,249442,9547457,0.026126538197553548
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Full house,249442,9547457,0.026126538197553548
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Full house,247451,9456791,0.026166487130782526
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Full house,249442,9547457,0.026126538197553548
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Full house,245412,9366260,0.02620170697802538
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Full house,249442,9547457,0.026126538197553548
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Full house,235961,8943349,0.0263839642174313
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Full house,249442,9547457,0.026126538197553548
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Four of a kind,16718,10000000,0.0016718
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Four of a kind,16140,9547457,0.0016905025076310897
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Four of a kind,16140,9547457,0.0016905025076310897
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Four of a kind,16034,9456791,0.0016955011483282226
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Four of a kind,16140,9547457,0.0016905025076310897
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Four of a kind,15900,9366260,0.0016975825996715871
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Four of a kind,16140,9547457,0.0016905025076310897
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Four of a kind,15344,8943349,0.001715688384742673
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Four of a kind,16140,9547457,0.0016905025076310897
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Straight flush,2776,10000000,0.0002776
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Straight flush,2708,9547457,0.00028363573672025963
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Straight flush,2708,9547457,0.00028363573672025963
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Straight flush,2696,9456791,0.00028508613545546264
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Straight flush,2708,9547457,0.00028363573672025963
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Straight flush,2679,9366260,0.0002860266531144769
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Straight flush,2708,9547457,0.00028363573672025963
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Straight flush,2554,8943349,0.00028557534766897726
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Straight flush,2708,9547457,0.00028363573672025963
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,all-dealt,,,Royal flush,309,10000000,3.09e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,reoptimized,Royal flush,308,9547457,3.2259899154298364e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,optimal,frozen,Royal flush,308,9547457,3.2259899154298364e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,reoptimized,Royal flush,307,9456791,3.2463443466182136e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-flop-check,frozen,Royal flush,308,9547457,3.2259899154298364e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,reoptimized,Royal flush,307,9366260,3.2777223779822467e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-turn-check,frozen,Royal flush,308,9547457,3.2259899154298364e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,reoptimized,Royal flush,307,8943349,3.432718548722632e-05
+1,evolution-texas-holdem-bonus-poker-v2.7.4-main,simulation,42,10000000,showdown,force-both-check,frozen,Royal flush,308,9547457,3.2259899154298364e-05
