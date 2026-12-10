@@ -8,3 +8,4 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 include(CTest)
 add_subdirectory(three-card-poker)
+add_subdirectory(caribbean-stud-poker)
