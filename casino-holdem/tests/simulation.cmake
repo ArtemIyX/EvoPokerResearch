@@ -1,0 +1,32 @@
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}" --rounds 10000 --seed 42
+                --output-dir "${OUTPUT}" RESULT_VARIABLE status OUTPUT_VARIABLE first)
+if(NOT status EQUAL 0 OR NOT first MATCHES "Seed: 42" OR NOT first MATCHES "Net: -10000")
+    message(FATAL_ERROR "simulation and export smoke failed")
+endif()
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}" --rounds 10000 --seed 42
+                RESULT_VARIABLE status OUTPUT_VARIABLE second)
+string(REGEX REPLACE "Simulation seconds: [^\n]*" "" first "${first}")
+string(REGEX REPLACE "Simulation seconds: [^\n]*" "" second "${second}")
+if(NOT status EQUAL 0 OR NOT first STREQUAL second)
+    message(FATAL_ERROR "seeded CLI output changed between runs")
+endif()
+file(READ "${OUTPUT}/simulation-10000.json" json)
+file(READ "${OUTPUT}/simulation-10000.csv" csv)
+string(JSON schema GET "${json}" schema)
+string(JSON rounds GET "${json}" rounds)
+string(JSON net GET "${json}" policies 0 net)
+string(JSON folded_net GET "${json}" policies 4 net)
+if(NOT schema EQUAL 1 OR NOT rounds EQUAL 10000 OR NOT net EQUAL 29 OR NOT folded_net EQUAL -10000 OR
+    NOT csv MATCHES "Optimal with flop,net,${net}[\r\n]")
+    message(FATAL_ERROR "export totals mismatch")
+endif()
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}.missing" --rounds 10000 --seed 42
+                RESULT_VARIABLE bad ERROR_VARIABLE error)
+if(NOT bad EQUAL 2 OR NOT error MATCHES "policy")
+    message(FATAL_ERROR "missing policy accepted")
+endif()
+execute_process(COMMAND "${CLI}" simulate --policy-file "${POLICY}" --rounds 1 --seed 42
+                --output-dir "${POLICY}" RESULT_VARIABLE bad ERROR_VARIABLE error)
+if(NOT bad EQUAL 2 OR error STREQUAL "")
+    message(FATAL_ERROR "file accepted as an export directory")
+endif()

@@ -1,0 +1,16 @@
+execute_process(COMMAND "${CLI}" --help RESULT_VARIABLE status OUTPUT_VARIABLE output)
+if(NOT status EQUAL 0 OR NOT output MATCHES "validate-deal")
+    message(FATAL_ERROR "help failed")
+endif()
+execute_process(COMMAND "${CLI}" validate-deal As Ks Qs Js 2d 3d 4d 5d 6d
+                RESULT_VARIABLE status OUTPUT_VARIABLE output)
+if(NOT status EQUAL 0 OR NOT output MATCHES "Valid Casino")
+    message(FATAL_ERROR "valid deal rejected")
+endif()
+foreach(last IN ITEMS As 0h)
+    execute_process(COMMAND "${CLI}" validate-deal As Ks Qs Js 2d 3d 4d 5d "${last}"
+                    RESULT_VARIABLE status ERROR_VARIABLE error)
+    if(NOT status EQUAL 2 OR NOT error MATCHES "duplicate card|invalid rank")
+        message(FATAL_ERROR "bad cards accepted")
+    endif()
+endforeach()
